@@ -1,0 +1,49 @@
+- generic [ref=e2]:
+  - banner [ref=e451]:
+    - generic [ref=e452]:
+      - link "Randevu Asistanı ana sayfa" [ref=e453] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e454]: +
+        - generic [ref=e455]: Randevu Asistanı
+      - navigation "Ana menü" [ref=e456]:
+        - link "Özet" [ref=e457] [cursor=pointer]:
+          - /url: "#home"
+        - link "Arama" [ref=e458] [cursor=pointer]:
+          - /url: "#search"
+        - link "Takipler" [ref=e459] [cursor=pointer]:
+          - /url: "#watches"
+        - link "Doktorlar" [ref=e460] [cursor=pointer]:
+          - /url: "#doctors"
+        - link "Hastaneler" [ref=e461] [cursor=pointer]:
+          - /url: "#hospitals"
+        - link "Gizlilik" [ref=e462] [cursor=pointer]:
+          - /url: "#privacy"
+        - link "MHRS" [ref=e463] [cursor=pointer]:
+          - /url: https://www.mhrs.gov.tr/vatandas/
+  - main [ref=e464]:
+    - generic [ref=e465]:
+      - generic [ref=e466]:
+        - generic [ref=e467]:
+          - paragraph [ref=e468]: Takip detayı
+          - heading "Dr. Ayşe Yılmaz" [level=2] [ref=e469]
+          - paragraph [ref=e470]: Dermatoloji - Göztepe Prof. Dr. Süleyman Yalçın Şehir Hastanesi
+        - generic [ref=e471]: Aktif
+      - generic [ref=e472]:
+        - generic [ref=e473]:
+          - heading "Tercihler" [level=3] [ref=e474]
+          - paragraph [ref=e475]: "Tarih aralığı: 2026-07-07 - 2026-07-21"
+          - paragraph [ref=e476]: "Saat: morning"
+          - paragraph [ref=e477]: "Öncelik: medium · Hatırlatma: daily"
+          - generic [ref=e478]:
+            - button "Aktif" [ref=e479] [cursor=pointer]
+            - button "Duraklat" [ref=e480] [cursor=pointer]
+            - button "Tamamlandı" [ref=e481] [cursor=pointer]
+            - button "Sil" [ref=e482] [cursor=pointer]
+        - generic [ref=e483]:
+          - heading "Olay geçmişi" [level=3] [ref=e484]
+          - generic [ref=e486]:
+            - strong [ref=e487]: watch.created
+            - text: 06.07.2026 16:00:34
+  - contentinfo [ref=e488]:
+    - paragraph [ref=e489]: Randevu Asistanı - resmi MHRS işlemleri kullanıcı tarafından yapılır. Bu uygulama karar destek ve takip aracıdır.
+  - status [ref=e490]: Dr. Ayşe Yılmaz için takip oluşturuldu.

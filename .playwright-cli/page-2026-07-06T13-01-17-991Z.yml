@@ -1,0 +1,43 @@
+- generic [ref=e2]:
+  - banner [ref=e613]:
+    - generic [ref=e614]:
+      - link "Randevu Asistanı ana sayfa" [ref=e615] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e616]: +
+        - generic [ref=e617]: Randevu Asistanı
+      - navigation "Ana menü" [ref=e618]:
+        - link "Özet" [ref=e619] [cursor=pointer]:
+          - /url: "#home"
+        - link "Arama" [ref=e620] [cursor=pointer]:
+          - /url: "#search"
+        - link "Takipler" [ref=e621] [cursor=pointer]:
+          - /url: "#watches"
+        - link "Doktorlar" [ref=e622] [cursor=pointer]:
+          - /url: "#doctors"
+        - link "Hastaneler" [ref=e623] [cursor=pointer]:
+          - /url: "#hospitals"
+        - link "Gizlilik" [ref=e624] [cursor=pointer]:
+          - /url: "#privacy"
+        - link "MHRS" [ref=e625] [cursor=pointer]:
+          - /url: https://www.mhrs.gov.tr/vatandas/
+  - main [ref=e626]:
+    - generic [ref=e627]:
+      - paragraph [ref=e628]: Gizlilik
+      - heading "Kontrol sende" [level=2] [ref=e629]
+      - generic [ref=e630]:
+        - article [ref=e631]:
+          - heading "Bildirim izni" [level=3] [ref=e632]
+          - paragraph [ref=e633]: Bu statik sürüm verileri sadece tarayıcının yerel depolamasında tutar.
+          - paragraph [ref=e634]:
+            - text: "Durum:"
+            - strong [ref=e635]: Kapalı
+          - generic [ref=e636]:
+            - button "İzni aç" [ref=e637] [cursor=pointer]
+            - button "İzni kapat" [ref=e638] [cursor=pointer]
+        - article [ref=e639]:
+          - heading "Veri yönetimi" [level=3] [ref=e640]
+          - paragraph [ref=e641]: Takipler, arama geçmişi ve olaylar bu cihazdaki localStorage alanına yazılır.
+          - button "Yerel verileri temizle" [ref=e643] [cursor=pointer]
+      - generic [ref=e644]: Randevu Asistanı MHRS hesabı istemez, şifre saklamaz, ekran kazıma yapmaz ve randevuyu sizin adınıza almaz.
+  - contentinfo [ref=e645]:
+    - paragraph [ref=e646]: Randevu Asistanı - resmi MHRS işlemleri kullanıcı tarafından yapılır. Bu uygulama karar destek ve takip aracıdır.

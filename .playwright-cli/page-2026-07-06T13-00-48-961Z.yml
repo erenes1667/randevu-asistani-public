@@ -1,0 +1,53 @@
+- generic [ref=e2]:
+  - banner [ref=e530]:
+    - generic [ref=e531]:
+      - link "Randevu Asistanı ana sayfa" [ref=e532] [cursor=pointer]:
+        - /url: "#home"
+        - generic [ref=e533]: +
+        - generic [ref=e534]: Randevu Asistanı
+      - navigation "Ana menü" [ref=e535]:
+        - link "Özet" [ref=e536] [cursor=pointer]:
+          - /url: "#home"
+        - link "Arama" [ref=e537] [cursor=pointer]:
+          - /url: "#search"
+        - link "Takipler" [ref=e538] [cursor=pointer]:
+          - /url: "#watches"
+        - link "Doktorlar" [ref=e539] [cursor=pointer]:
+          - /url: "#doctors"
+        - link "Hastaneler" [ref=e540] [cursor=pointer]:
+          - /url: "#hospitals"
+        - link "Gizlilik" [ref=e541] [cursor=pointer]:
+          - /url: "#privacy"
+        - link "MHRS" [ref=e542] [cursor=pointer]:
+          - /url: https://www.mhrs.gov.tr/vatandas/
+  - main [ref=e543]:
+    - generic [ref=e544]:
+      - generic [ref=e545]:
+        - generic [ref=e546]:
+          - paragraph [ref=e547]: Takip detayı
+          - heading "Dr. Ayşe Yılmaz" [level=2] [ref=e548]
+          - paragraph [ref=e549]: Dermatoloji - Göztepe Prof. Dr. Süleyman Yalçın Şehir Hastanesi
+        - generic [ref=e550]: Duraklatıldı
+      - generic [ref=e551]:
+        - generic [ref=e552]:
+          - heading "Tercihler" [level=3] [ref=e553]
+          - paragraph [ref=e554]: "Tarih aralığı: 2026-07-07 - 2026-07-21"
+          - paragraph [ref=e555]: "Saat: morning"
+          - paragraph [ref=e556]: "Öncelik: medium · Hatırlatma: daily"
+          - generic [ref=e557]:
+            - button "Aktif" [ref=e558] [cursor=pointer]
+            - button "Duraklat" [ref=e559] [cursor=pointer]
+            - button "Tamamlandı" [ref=e560] [cursor=pointer]
+            - button "Sil" [ref=e561] [cursor=pointer]
+        - generic [ref=e562]:
+          - heading "Olay geçmişi" [level=3] [ref=e563]
+          - generic [ref=e564]:
+            - generic [ref=e565]:
+              - strong [ref=e566]: watch.status_changed
+              - text: 06.07.2026 16:00:48
+            - generic [ref=e567]:
+              - strong [ref=e568]: watch.created
+              - text: 06.07.2026 16:00:34
+  - contentinfo [ref=e569]:
+    - paragraph [ref=e570]: Randevu Asistanı - resmi MHRS işlemleri kullanıcı tarafından yapılır. Bu uygulama karar destek ve takip aracıdır.
+  - status [ref=e571]: Takip durumu Duraklatıldı olarak güncellendi.
